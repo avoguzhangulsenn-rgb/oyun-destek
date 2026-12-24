@@ -1,29 +1,50 @@
-# Gizlilik Politikası — Kelime Halatı
+# Gizlilik Politikası: Kelime Halatı
 
-*Son güncelleme: 21 Aralık 2026*
+Son güncelleme: 25 Aralık 2026
 
-Kelime Halatı ("Uygulama") hiçbir kişisel veri toplamaz, saklamaz veya paylaşmaz.
-
-- Uygulama internete bağlanmaz; tüm kelime listeleri cihazın içindedir.
+## Oyunun kendisi
 - Hesap, giriş veya kayıt yoktur.
-- Reklam, analiz (analytics), çökme raporlama veya takip araçları yoktur; üçüncü taraf SDK kullanılmaz.
-- Yalnızca sizin ayarlarınız (kelime dili, ses ve titreşim tercihleri, robot seviyesi) cihazınızda yerel olarak saklanır ve cihazdan hiçbir yere gönderilmez. Uygulamayı silmek bu ayarları da siler.
-- Uygulama çocuklardan veya yetişkinlerden bilerek hiçbir bilgi toplamaz.
+- Ayarlarınız (kelime dili, ses, titreşim, robot seviyesi) ve reklam sıklığı için tutulan maç sayısı **yalnızca cihazınızda** saklanır, bize gönderilmez. Uygulamayı sildiğinizde bu bilgiler de silinir.
+- Oyunu internet bağlantısı olmadan da oynayabilirsiniz; o zaman reklam yüklenmez.
 
-Sorularınız için: oguzhangulsen@outlook.com
+## Reklamlar (Google AdMob)
+Kelime Halatı, Google LLC'nin AdMob hizmetiyle reklam gösterir: menüde banner, oyun aralarında seyrek geçiş reklamı ve yalnızca siz isterseniz ödüllü reklam (robota yenildiğinizde halatı ortaya almak için). Google; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için cihazınızdan şu verileri toplayabilir:
+- Reklam kimliği (IDFA). Yalnızca iOS izin ekranında **izin verirseniz** kullanılır.
+- IP adresi ve buna dayalı yaklaşık konum
+- Cihaz ve uygulama bilgileri, reklam etkileşimleri, çökme ve performans verileri
+
+Bu verileri Google kendi politikasına göre işler: <https://policies.google.com/privacy> ve <https://policies.google.com/technologies/partner-sites>
+
+## Seçimleriniz
+- İzleme iznini istediğiniz zaman *Ayarlar → Gizlilik ve Güvenlik → İzleme* bölümünden kapatabilirsiniz. Reklamlar kişiselleştirilmeden gösterilmeye devam eder.
+- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk açılışta onay ekranı gösterilir. Tercihinizi sonradan Ayarlar ekranındaki "Reklam Tercihleri" ile değiştirebilirsiniz.
+
+## Çocuklar
+Oyun 13 yaş altındaki çocuklara özel olarak tasarlanmamıştır ve onlardan bilerek kişisel veri toplamaz.
+
+## KVKK kapsamındaki haklarınız
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesindeki haklarınızı (bilgi talep etme, düzeltme, silme, itiraz) kullanmak için bize ulaşabilirsiniz. Reklam verilerini Google işlediği için ilgili talepler Google'a da iletilebilir.
+
+## Değişiklikler
+Bu politika değişirse güncel metin bu sayfada yayımlanır.
+
+## İletişim
+oguzhangulsen@outlook.com
 
 ---
 
-# Privacy Policy — Letter Rope
+# Privacy Policy: Letter Rope (Kelime Halatı)
 
-*Last updated: 21 December 2026*
+Last updated: 25 December 2026
 
-Letter Rope (the "App") does not collect, store or share any personal data.
+**The game itself.** There is no account or sign-in. Your settings (word language, sound, haptics, robot level) and a count of matches finished, used to limit how often ads appear, are stored **only on your device** and are never sent to us; deleting the app deletes them. You can play without an internet connection, in which case no ads load.
 
-- The App never connects to the internet; all word lists are bundled on the device.
-- There are no accounts, sign-ins or registrations.
-- There are no ads, analytics, crash reporting or tracking tools, and no third-party SDKs.
-- Only your settings (word language, sound and haptics preferences, robot level) are stored locally on your device and are never sent anywhere. Deleting the App deletes them.
-- The App does not knowingly collect any information from children or adults.
+**Advertising (Google AdMob).** Letter Rope shows ads served by Google LLC's AdMob: a banner on the menu, occasional full-screen ads between games, and rewarded ads only when you ask for one (a second chance after losing to the robot). To serve, measure and protect ads, Google may collect your advertising identifier (IDFA, only if you allow tracking in the iOS prompt), IP address and approximate location derived from it, device and app information, ad interactions, and crash and performance data. Google processes this data under its own policies: <https://policies.google.com/privacy> and <https://policies.google.com/technologies/partner-sites>
 
-Questions: oguzhangulsen@outlook.com
+**Your choices.** You can turn tracking off at any time in *Settings → Privacy & Security → Tracking*; ads then continue without personalisation. In the EEA, the UK and Switzerland a consent form is shown on first launch, and you can change your choice later with "Ad Choices" in Settings.
+
+**Children.** The game is not directed at children under 13 and does not knowingly collect their personal data.
+
+**Changes.** If this policy changes, the updated text will be published on this page.
+
+**Contact.** oguzhangulsen@outlook.com

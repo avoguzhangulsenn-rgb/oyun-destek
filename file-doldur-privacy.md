@@ -1,29 +1,50 @@
-# Gizlilik Politikası — File Doldur
+# Gizlilik Politikası: File Doldur
 
-_Son güncelleme: 21 Aralık 2026_
+Son güncelleme: 25 Aralık 2026
 
-File Doldur ("uygulama") hiçbir kişisel veri toplamaz, saklamaz veya paylaşmaz.
+## Oyunun kendisi
+- Hesap, giriş veya kayıt yoktur.
+- Oyun ilerlemeniz (bölüm yıldızları, en yüksek puanlar), ses/titreşim ayarlarınız ve reklam sıklığı için tutulan oyun sayısı **yalnızca cihazınızda** saklanır, bize gönderilmez. Uygulamayı sildiğinizde bu bilgiler de silinir.
+- Oyunu internet bağlantısı olmadan da oynayabilirsiniz; o zaman reklam yüklenmez.
 
-- Uygulama internete bağlanmaz; sunucu, analiz, reklam veya izleme hizmeti kullanmaz.
-- Hesap veya giriş yoktur.
-- Oyun ilerlemeniz (bölüm yıldızları, en yüksek puanlar) ve ayarlarınız (ses, titreşim) yalnızca cihazınızda, uygulamanın yerel depolamasında tutulur ve hiçbir yere gönderilmez. Uygulamayı silerseniz bu bilgiler de silinir.
-- Uygulama kamera, mikrofon, konum, kişiler veya fotoğraflara erişmez.
-- Uygulama çocuklardan bilerek veri toplamaz; zaten hiç kimseden veri toplamaz.
+## Reklamlar (Google AdMob)
+File Doldur, Google LLC'nin AdMob hizmetiyle reklam gösterir: menüde banner, oyun aralarında seyrek geçiş reklamı ve yalnızca siz isterseniz ödüllü reklam (bir siparişi yeniden denerken ipucu için). Google; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için cihazınızdan şu verileri toplayabilir:
+- Reklam kimliği (IDFA). Yalnızca iOS izin ekranında **izin verirseniz** kullanılır.
+- IP adresi ve buna dayalı yaklaşık konum
+- Cihaz ve uygulama bilgileri, reklam etkileşimleri, çökme ve performans verileri
 
-Sorularınız için: oguzhangulsen@outlook.com
+Bu verileri Google kendi politikasına göre işler: <https://policies.google.com/privacy> ve <https://policies.google.com/technologies/partner-sites>
+
+## Seçimleriniz
+- İzleme iznini istediğiniz zaman *Ayarlar → Gizlilik ve Güvenlik → İzleme* bölümünden kapatabilirsiniz. Reklamlar kişiselleştirilmeden gösterilmeye devam eder.
+- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk açılışta onay ekranı gösterilir. Tercihinizi sonradan "Nasıl oynanır" ekranındaki "Reklam Tercihleri" ile değiştirebilirsiniz.
+
+## Çocuklar
+Oyun 13 yaş altındaki çocuklara özel olarak tasarlanmamıştır ve onlardan bilerek kişisel veri toplamaz.
+
+## KVKK kapsamındaki haklarınız
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesindeki haklarınızı (bilgi talep etme, düzeltme, silme, itiraz) kullanmak için bize ulaşabilirsiniz. Reklam verilerini Google işlediği için ilgili talepler Google'a da iletilebilir.
+
+## Değişiklikler
+Bu politika değişirse güncel metin bu sayfada yayımlanır.
+
+## İletişim
+oguzhangulsen@outlook.com
 
 ---
 
-# Privacy Policy — Bazaar Bag (File Doldur)
+# Privacy Policy: Bazaar Bag (File Doldur)
 
-_Last updated: 21 December 2026_
+Last updated: 25 December 2026
 
-Bazaar Bag ("the app") does not collect, store or share any personal data.
+**The game itself.** There is no account or sign-in. Your progress (stars, best scores), sound/vibration settings and a count of games finished, used to limit how often ads appear, are stored **only on your device** and are never sent to us; deleting the app deletes them. You can play without an internet connection, in which case no ads load.
 
-- The app never connects to the internet and uses no servers, analytics, advertising or tracking services.
-- There are no accounts or sign-ins.
-- Your game progress (stars per level, best scores) and settings (sound, vibration) are stored only on your device, in the app's local storage, and are never sent anywhere. Deleting the app deletes them.
-- The app does not access the camera, microphone, location, contacts or photos.
-- The app does not knowingly collect data from children — it collects no data from anyone.
+**Advertising (Google AdMob).** Bazaar Bag shows ads served by Google LLC's AdMob: a banner on the menu, occasional full-screen ads between games, and rewarded ads only when you ask for one (a hint when you retry an order). To serve, measure and protect ads, Google may collect your advertising identifier (IDFA, only if you allow tracking in the iOS prompt), IP address and approximate location derived from it, device and app information, ad interactions, and crash and performance data. Google processes this data under its own policies: <https://policies.google.com/privacy> and <https://policies.google.com/technologies/partner-sites>
 
-Questions: oguzhangulsen@outlook.com
+**Your choices.** You can turn tracking off at any time in *Settings → Privacy & Security → Tracking*; ads then continue without personalisation. In the EEA, the UK and Switzerland a consent form is shown on first launch, and you can change your choice later with "Ad Choices" on the "How to play" screen.
+
+**Children.** The game is not directed at children under 13 and does not knowingly collect their personal data.
+
+**Changes.** If this policy changes, the updated text will be published on this page.
+
+**Contact.** oguzhangulsen@outlook.com

@@ -1,29 +1,50 @@
-# Gizlilik Politikası — Çay Bardağı Kulesi
+# Gizlilik Politikası: Çay Bardağı Kulesi
 
-Son güncelleme: 22 Aralık 2026
+Son güncelleme: 25 Aralık 2026
 
-Çay Bardağı Kulesi **hiçbir kişisel veri toplamaz, saklamaz veya paylaşmaz.**
+## Oyunun kendisi
+- Hesap, giriş veya kayıt yoktur.
+- En yüksek skorunuz, ses tercihiniz ve reklam sıklığı için tutulan oyun sayısı **yalnızca cihazınızda** saklanır, bize gönderilmez. Uygulamayı sildiğinizde bu bilgiler de silinir.
+- Oyunu internet bağlantısı olmadan da oynayabilirsiniz; o zaman reklam yüklenmez.
 
-- Uygulamada hesap, giriş, reklam, analiz veya takip aracı yoktur.
-- Uygulama internete bağlanmaz.
-- Yalnızca en yüksek skorunuz ve ses açık/kapalı tercihiniz, oyunun çalışması için **sadece cihazınızda** saklanır. Bu bilgiler hiçbir sunucuya gönderilmez ve uygulamayı sildiğinizde silinir.
-- Üçüncü taraf yazılım geliştirme kiti (SDK) kullanılmaz.
-- Uygulama çocuklardan veya herhangi birinden bilerek veri toplamaz.
+## Reklamlar (Google AdMob)
+Çay Bardağı Kulesi, Google LLC'nin AdMob hizmetiyle reklam gösterir: menüde banner, oyun aralarında seyrek geçiş reklamı ve yalnızca siz isterseniz ödüllü reklam (kule yıkılınca puanınızı koruyup devam etmek için). Google; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için cihazınızdan şu verileri toplayabilir:
+- Reklam kimliği (IDFA). Yalnızca iOS izin ekranında **izin verirseniz** kullanılır.
+- IP adresi ve buna dayalı yaklaşık konum
+- Cihaz ve uygulama bilgileri, reklam etkileşimleri, çökme ve performans verileri
 
-Sorularınız için: oguzhangulsen@outlook.com
+Bu verileri Google kendi politikasına göre işler: <https://policies.google.com/privacy> ve <https://policies.google.com/technologies/partner-sites>
+
+## Seçimleriniz
+- İzleme iznini istediğiniz zaman *Ayarlar → Gizlilik ve Güvenlik → İzleme* bölümünden kapatabilirsiniz. Reklamlar kişiselleştirilmeden gösterilmeye devam eder.
+- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk açılışta onay ekranı gösterilir. Tercihinizi sonradan "Nasıl oynanır" ekranındaki "Reklam Tercihleri" ile değiştirebilirsiniz.
+
+## Çocuklar
+Oyun 13 yaş altındaki çocuklara özel olarak tasarlanmamıştır ve onlardan bilerek kişisel veri toplamaz.
+
+## KVKK kapsamındaki haklarınız
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesindeki haklarınızı (bilgi talep etme, düzeltme, silme, itiraz) kullanmak için bize ulaşabilirsiniz. Reklam verilerini Google işlediği için ilgili talepler Google'a da iletilebilir.
+
+## Değişiklikler
+Bu politika değişirse güncel metin bu sayfada yayımlanır.
+
+## İletişim
+oguzhangulsen@outlook.com
 
 ---
 
-# Privacy Policy — Tea Glass Tower
+# Privacy Policy: Tea Glass Tower (Çay Bardağı Kulesi)
 
-Last updated: 22 December 2026
+Last updated: 25 December 2026
 
-Tea Glass Tower **does not collect, store or share any personal data.**
+**The game itself.** There is no account or sign-in. Your best score, sound setting and a count of games finished, used to limit how often ads appear, are stored **only on your device** and are never sent to us; deleting the app deletes them. You can play without an internet connection, in which case no ads load.
 
-- The app has no accounts, sign-in, ads, analytics or tracking.
-- The app never connects to the internet.
-- Only your best score and your sound on/off setting are stored, **on your device only**, so the game works. They are never sent to any server and are deleted when you delete the app.
-- No third-party SDKs are used.
-- The app does not knowingly collect data from children or anyone else.
+**Advertising (Google AdMob).** Tea Glass Tower shows ads served by Google LLC's AdMob: a banner on the menu, occasional full-screen ads between games, and rewarded ads only when you ask for one (to keep your score after the tower falls). To serve, measure and protect ads, Google may collect your advertising identifier (IDFA, only if you allow tracking in the iOS prompt), IP address and approximate location derived from it, device and app information, ad interactions, and crash and performance data. Google processes this data under its own policies: <https://policies.google.com/privacy> and <https://policies.google.com/technologies/partner-sites>
 
-Contact: oguzhangulsen@outlook.com
+**Your choices.** You can turn tracking off at any time in *Settings → Privacy & Security → Tracking*; ads then continue without personalisation. In the EEA, the UK and Switzerland a consent form is shown on first launch, and you can change your choice later with "Ad Choices" on the "How to play" screen.
+
+**Children.** The game is not directed at children under 13 and does not knowingly collect their personal data.
+
+**Changes.** If this policy changes, the updated text will be published on this page.
+
+**Contact.** oguzhangulsen@outlook.com
