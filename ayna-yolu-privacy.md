@@ -1,33 +1,50 @@
 # Gizlilik Politikası: Ayna Yolu
 
-Son güncelleme: 21 Aralık 2026
+Son güncelleme: 24 Aralık 2026
 
-Ayna Yolu ("uygulama") hiçbir kişisel veri toplamaz, saklamaz, paylaşmaz ve satmaz.
+## Oyunun kendisi
+- Hesap, giriş veya kayıt yoktur.
+- Bölüm ilerlemeniz, en iyi hamle sayılarınız, ses/titreşim ayarlarınız ve reklam sıklığı için tutulan oyun sayısı **yalnızca cihazınızda** saklanır, bize gönderilmez. Uygulamayı sildiğinizde bu bilgiler de silinir.
+- Oyunu internet bağlantısı olmadan da oynayabilirsiniz; o zaman reklam yüklenmez.
 
-- **Hesap yok:** Uygulama kayıt ya da giriş istemez.
-- **İnternet yok:** Uygulama ağ bağlantısı kurmaz; tamamen çevrimdışı çalışır.
-- **Reklam ve takip yok:** Üçüncü taraf reklam, analiz ya da takip yazılımı (SDK) içermez. Cihaz tanımlayıcılarına erişmez.
-- **Cihazda saklanan bilgiler:** Bölüm ilerlemeniz, en iyi hamle sayılarınız ve ses/titreşim ayarlarınız yalnızca cihazınızda (iOS UserDefaults) saklanır. Bu bilgiler cihazdan dışarı gönderilmez. Ayarlar → İlerlemeyi Sıfırla ile ya da uygulamayı silerek bunları kaldırabilirsiniz.
-- **Çocuklar:** Uygulama hiçbir yaştan kullanıcıdan veri toplamadığı için çocuklar için de güvenlidir.
+## Reklamlar (Google AdMob)
+Ayna Yolu, Google LLC'nin AdMob hizmetiyle reklam gösterir: menüde banner, oyun aralarında seyrek geçiş reklamı ve yalnızca siz isterseniz ödüllü reklam (tek kişilik oyunda ipucu). Google; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için cihazınızdan şu verileri toplayabilir:
+- Reklam kimliği (IDFA). Yalnızca iOS izin ekranında **izin verirseniz** kullanılır.
+- IP adresi ve buna dayalı yaklaşık konum
+- Cihaz ve uygulama bilgileri, reklam etkileşimleri, çökme ve performans verileri
 
+Bu verileri Google kendi politikasına göre işler: <https://policies.google.com/privacy> ve <https://policies.google.com/technologies/partner-sites>
+
+## Seçimleriniz
+- İzleme iznini istediğiniz zaman *Ayarlar → Gizlilik ve Güvenlik → İzleme* bölümünden kapatabilirsiniz. Reklamlar kişiselleştirilmeden gösterilmeye devam eder.
+- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk açılışta onay ekranı gösterilir. Tercihinizi sonradan Ayarlar ekranındaki "Reklam Tercihleri" ile değiştirebilirsiniz.
+
+## Çocuklar
+Oyun 13 yaş altındaki çocuklara özel olarak tasarlanmamıştır ve onlardan bilerek kişisel veri toplamaz.
+
+## KVKK kapsamındaki haklarınız
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesindeki haklarınızı (bilgi talep etme, düzeltme, silme, itiraz) kullanmak için bize ulaşabilirsiniz. Reklam verilerini Google işlediği için ilgili talepler Google'a da iletilebilir.
+
+## Değişiklikler
 Bu politika değişirse güncel metin bu sayfada yayımlanır.
 
-İletişim: oguzhangulsen@outlook.com
+## İletişim
+oguzhangulsen@outlook.com
 
 ---
 
 # Privacy Policy: Mirror Steps (Ayna Yolu)
 
-Last updated: 21 December 2026
+Last updated: 24 December 2026
 
-Mirror Steps ("the app") does not collect, store, share or sell any personal data.
+**The game itself.** There is no account or sign-in. Your level progress, best move counts, sound/vibration settings and a count of levels finished, used to limit how often ads appear, are stored **only on your device** and are never sent to us; deleting the app deletes them. You can play without an internet connection, in which case no ads load.
 
-- **No account:** the app never asks you to sign up or sign in.
-- **No internet:** the app makes no network connections and works fully offline.
-- **No ads or tracking:** it contains no third-party advertising, analytics or tracking SDKs and does not access device identifiers.
-- **Stored on your device:** your level progress, best move counts and sound/vibration settings are kept only on your device (iOS UserDefaults). They never leave the device. You can delete them with Settings → Reset Progress or by deleting the app.
-- **Children:** because the app collects no data from anyone of any age, it is safe for children.
+**Advertising (Google AdMob).** Mirror Steps shows ads served by Google LLC's AdMob: a banner on the menu, occasional full-screen ads between games, and rewarded ads only when you ask for one (a hint in solo play). To serve, measure and protect ads, Google may collect your advertising identifier (IDFA, only if you allow tracking in the iOS prompt), IP address and approximate location derived from it, device and app information, ad interactions, and crash and performance data. Google processes this data under its own policies: <https://policies.google.com/privacy> and <https://policies.google.com/technologies/partner-sites>
 
-If this policy changes, the updated text will be published on this page.
+**Your choices.** You can turn tracking off at any time in *Settings → Privacy & Security → Tracking*; ads then continue without personalisation. In the EEA, the UK and Switzerland a consent form is shown on first launch, and you can change your choice later with "Ad Choices" in Settings.
 
-Contact: oguzhangulsen@outlook.com
+**Children.** The game is not directed at children under 13 and does not knowingly collect their personal data.
+
+**Changes.** If this policy changes, the updated text will be published on this page.
+
+**Contact.** oguzhangulsen@outlook.com

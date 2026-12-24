@@ -1,37 +1,50 @@
 # Gizlilik Politikası — Gölge Definesi
 
-Son güncelleme: 21 Aralık 2026
+Son güncelleme: 24 Aralık 2026
 
-Gölge Definesi ("uygulama") hiçbir kişisel veri toplamaz, saklamaz veya paylaşmaz.
-
+## Oyunun kendisi
 - Hesap, giriş veya kayıt yoktur.
-- Uygulama internete bağlanmaz; sunucuya hiçbir veri gönderilmez.
-- Reklam, analiz (analytics), çökme raporlama veya takip araçları (üçüncü taraf SDK) kullanılmaz.
-- Yalnızca oyun ayarlarınız (harita boyutu, mücevher sayısı, zorluk) cihazınızda yerel olarak saklanır. Uygulamayı sildiğinizde bu ayarlar da silinir.
-- Uygulama konum, kamera, mikrofon, kişiler veya fotoğraflar gibi izinler istemez.
+- Oyun ayarlarınız (harita boyutu, mücevher sayısı, zorluk) ve reklam sıklığı için tutulan oyun sayısı **yalnızca cihazınızda** saklanır, bize gönderilmez. Uygulamayı sildiğinizde bu bilgiler de silinir.
+- Oyunu internet bağlantısı olmadan da oynayabilirsiniz; o zaman reklam yüklenmez.
 
-Çocukların gizliliği: Uygulama hiçbir yaş grubundan veri toplamaz.
+## Reklamlar (Google AdMob)
+Gölge Definesi, Google LLC'nin AdMob hizmetiyle reklam gösterir: menüde banner, oyun aralarında seyrek geçiş reklamı ve yalnızca siz isterseniz ödüllü reklam (bilgisayara karşı oyunda ipucu). Google; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için cihazınızdan şu verileri toplayabilir:
+- Reklam kimliği (IDFA). Yalnızca iOS izin ekranında **izin verirseniz** kullanılır.
+- IP adresi ve buna dayalı yaklaşık konum
+- Cihaz ve uygulama bilgileri, reklam etkileşimleri, çökme ve performans verileri
 
-Değişiklikler: Bu politika değişirse güncel sürüm bu sayfada yayınlanır.
+Bu verileri Google kendi politikasına göre işler: <https://policies.google.com/privacy> ve <https://policies.google.com/technologies/partner-sites>
 
-İletişim: oguzhangulsen@outlook.com
+## Seçimleriniz
+- İzleme iznini istediğiniz zaman *Ayarlar → Gizlilik ve Güvenlik → İzleme* bölümünden kapatabilirsiniz. Reklamlar kişiselleştirilmeden gösterilmeye devam eder.
+- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk açılışta onay ekranı gösterilir. Tercihinizi sonradan ana menüdeki "Reklam Tercihleri" ile değiştirebilirsiniz.
+
+## Çocuklar
+Oyun 13 yaş altındaki çocuklara özel olarak tasarlanmamıştır ve onlardan bilerek kişisel veri toplamaz.
+
+## KVKK kapsamındaki haklarınız
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesindeki haklarınızı (bilgi talep etme, düzeltme, silme, itiraz) kullanmak için bize ulaşabilirsiniz. Reklam verilerini Google işlediği için ilgili talepler Google'a da iletilebilir.
+
+## Değişiklikler
+Bu politika değişirse güncel metin bu sayfada yayımlanır.
+
+## İletişim
+oguzhangulsen@outlook.com
 
 ---
 
 # Privacy Policy — Shadow Cache
 
-Last updated: 21 December 2026
+Last updated: 24 December 2026
 
-Shadow Cache ("the app") does not collect, store or share any personal data.
+**The game itself.** There is no account or sign-in. Your game settings (map size, number of gems, difficulty) and a count of games played, used to limit how often ads appear, are stored **only on your device** and are never sent to us; deleting the app deletes them. You can play without an internet connection, in which case no ads load.
 
-- There is no account, sign-in or registration.
-- The app never connects to the internet; no data is sent to any server.
-- No advertising, analytics, crash-reporting or tracking tools (third-party SDKs) are used.
-- Only your game settings (map size, number of gems, difficulty) are stored locally on your device. Deleting the app deletes them.
-- The app does not request permissions such as location, camera, microphone, contacts or photos.
+**Advertising (Google AdMob).** Shadow Cache shows ads served by Google LLC's AdMob: a banner on the menu, occasional full-screen ads between games, and rewarded ads only when you ask for one (a hint against the computer). To serve, measure and protect ads, Google may collect your advertising identifier (IDFA, only if you allow tracking in the iOS prompt), IP address and approximate location derived from it, device and app information, ad interactions, and crash and performance data. Google processes this data under its own policies: <https://policies.google.com/privacy> and <https://policies.google.com/technologies/partner-sites>
 
-Children's privacy: the app collects no data from anyone of any age.
+**Your choices.** You can turn tracking off at any time in *Settings → Privacy & Security → Tracking*; ads then continue without personalisation. In the EEA, the UK and Switzerland a consent form is shown on first launch, and you can change your choice later with "Ad Choices" on the main menu.
 
-Changes: if this policy changes, the updated version will be published on this page.
+**Children.** The game is not directed at children under 13 and does not knowingly collect their personal data.
 
-Contact: oguzhangulsen@outlook.com
+**Changes.** If this policy changes, the updated text will be published on this page.
+
+**Contact.** oguzhangulsen@outlook.com
